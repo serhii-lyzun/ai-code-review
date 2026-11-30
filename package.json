@@ -17,7 +17,7 @@
     "benchmark": "node scripts/review-benchmark.mjs"
   },
   "dependencies": {
-    "@sentry/react": "^11.12.0",
+    "@sentry/react": "^11.20.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -28,8 +28,8 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "husky": "^9.1.7",
@@ -37,10 +37,10 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "lint-staged": "^17.6.2",
-    "oxlint": "^1.90.0",
+    "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6"
+    "vite": "^8.4.0"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx}": [
