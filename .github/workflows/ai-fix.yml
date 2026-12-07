@@ -345,7 +345,7 @@ jobs:
             cp "$POLICY" "$RUNNER_TEMP/policy.sh"
           fi
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: ai-fix-result
           path: .ai-fix
@@ -358,7 +358,7 @@ jobs:
 
       - name: Create ai-fixer App token
         id: app
-        uses: actions/create-github-app-token@v2
+        uses: actions/create-github-app-token@v3
         with:
           app-id: ${{ secrets.AI_FIXER_APP_ID }}
           private-key: ${{ secrets.AI_FIXER_PRIVATE_KEY }}
@@ -417,7 +417,7 @@ jobs:
       - name: Remove the ai-fix label
         run: gh pr edit "$PR" --repo "$REPO" --remove-label ai-fix >/dev/null || true
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         if: env.STATUS == 'ok'
         continue-on-error: true
         with:
