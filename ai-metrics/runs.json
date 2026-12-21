@@ -37,6 +37,33 @@
     "ToolSearch": 1,
     "mcp__github_comment__update_claude_comment": 1
    }
+  },
+  {
+   "id": 15447195316,
+   "run_id": 46562469442,
+   "agent": "release-summary",
+   "event": "schedule",
+   "pr": null,
+   "conclusion": "cancelled",
+   "started_at": "2026-12-01T02:37:26Z",
+   "cost_usd": 0.07213620000000001,
+   "turns": 4,
+   "duration_ms": 8278,
+   "is_error": false,
+   "subtype": "success",
+   "tokens": {
+    "input": 6,
+    "output": 880,
+    "cache_read": 40692,
+    "cache_write": 23702
+   },
+   "models": [
+    {
+     "model": "claude-sonnet-5-5",
+     "cost_usd": 0.07213620000000001
+    }
+   ],
+   "tools": {}
   }
  ]
 }
