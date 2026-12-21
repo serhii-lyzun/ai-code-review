@@ -17,30 +17,30 @@
     "benchmark": "node scripts/review-benchmark.mjs"
   },
   "dependencies": {
-    "@sentry/react": "^11.20.0",
+    "@sentry/react": "^11.28.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.31",
     "@swc/jest": "^0.2.39",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.4",
-    "@types/react": "^19.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@vitejs/plugin-react": "^6.3.1",
     "husky": "^9.1.7",
     "identity-obj-proxy": "^3.0.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "lint-staged": "^17.6.2",
-    "oxlint": "^1.95.0",
-    "prettier": "^3.10.1",
-    "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "lint-staged": "^17.7.0",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.4"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx}": [
