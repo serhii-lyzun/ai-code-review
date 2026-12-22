@@ -66,6 +66,33 @@
    "tools": {}
   },
   {
+   "id": 17472365465,
+   "run_id": 50767628520,
+   "agent": "release-summary",
+   "event": "schedule",
+   "pr": null,
+   "conclusion": "cancelled",
+   "started_at": "2026-12-21T09:14:04Z",
+   "cost_usd": 0.033922600000000004,
+   "turns": 4,
+   "duration_ms": 7429,
+   "is_error": false,
+   "subtype": "success",
+   "tokens": {
+    "input": 6,
+    "output": 826,
+    "cache_read": 56231,
+    "cache_write": 8011
+   },
+   "models": [
+    {
+     "model": "claude-sonnet-5-5",
+     "cost_usd": 0.033922600000000004
+    }
+   ],
+   "tools": {}
+  },
+  {
    "id": 17472046028,
    "run_id": 50877890368,
    "agent": "release-summary",
