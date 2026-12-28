@@ -119,7 +119,7 @@ jobs:
       - name: Copy the diff policy
         run: cp "$POLICY" "$RUNNER_TEMP/policy.sh"
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: ai-bugfix-context
           path: ${{ env.CONTEXT_DIR }}
@@ -375,7 +375,7 @@ jobs:
       - name: Copy the diff policy
         run: cp "$POLICY" "$RUNNER_TEMP/policy.sh"
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           name: ai-bugfix-result
           path: ${{ runner.temp }}/result
@@ -388,7 +388,7 @@ jobs:
 
       - name: Create ai-fixer App token
         id: app
-        uses: actions/create-github-app-token@v2
+        uses: actions/create-github-app-token@v3
         with:
           app-id: ${{ secrets.AI_FIXER_APP_ID }}
           private-key: ${{ secrets.AI_FIXER_PRIVATE_KEY }}
@@ -491,7 +491,7 @@ jobs:
       - name: Remove the ai-fixable label
         run: gh issue edit "$ISSUE" --repo "$REPO" --remove-label ai-fixable > /dev/null || true
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         if: env.CONTEXT_STATUS == 'ok'
         continue-on-error: true
         with:
